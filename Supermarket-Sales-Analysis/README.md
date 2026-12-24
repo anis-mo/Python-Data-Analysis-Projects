@@ -1,1 +1,224 @@
+# 🛒 Supermarket Sales Analysis | Python
 
+## 📌 Project Overview
+
+This project focuses on analyzing supermarket sales data using Python to explore sales performance, customer behavior, purchasing patterns, and product performance.
+
+The analysis uses Exploratory Data Analysis (EDA), statistical methods, and data visualization to identify trends, relationships, and potential business opportunities.
+
+The goal is to transform raw transaction data into meaningful insights that can help the supermarket understand its performance and make better business decisions.
+
+## 🎯 Objectives
+
+- Analyze sales performance across different branches and cities.
+- Identify the product lines generating the highest revenue.
+- Understand customer purchasing behavior.
+- Analyze payment method preferences.
+- Explore sales patterns throughout the day.
+- Examine the relationship between quantity purchased and sales.
+- Detect potential outliers in transaction sales.
+- Understand the distribution of customer ratings.
+- Create visualizations to communicate findings clearly.
+
+## 🗒️ Dataset
+
+The dataset was obtained from Kaggle and contains historical sales transactions from three supermarket branches in three different cities.
+
+- Number of records: 1,000 transactions.
+- Number of columns: 17.
+- Period covered: January to March 2019.
+- File format: CSV.
+
+### Dataset Columns
+
+The dataset contains the following attributes:
+- Invoice ID
+- Branch
+- City
+- Customer type
+- Gender
+- Product line
+- Unit price
+- Quantity
+- Tax 5%
+- Total
+- Date
+- Time
+- Payment
+- cogs
+- gross margin percentage
+- gross income
+- Rating
+
+## 🧹 Data Cleaning & Preparation
+
+Data cleaning and preparation were performed using Pandas to examine data quality and prepare the dataset for analysis.
+
+The main steps included:
+
+1. Dataset Inspection: Examined the dataset structure, dimensions, column names, and data types using Pandas.
+
+2. Missing Values: Checked for missing values to evaluate data completeness.
+
+3. Duplicate Records: Investigated duplicate transactions to assess data consistency.
+
+4. Inconsistent Values: Examined categorical columns to identify unexpected or inconsistent values.
+
+5. **Date Conversion: Converted the Date column into a datetime format using the appropriate day/month/year format.
+
+6. Time Conversion: Converted the Time column into a datetime format to facilitate time-based analysis.
+
+7. Feature Extraction: Extracted the hour from the Time column and created a new Hour column for analyzing sales throughout the day.
+
+8. Data Type Verification: Reviewed column data types to ensure they were suitable for analysis.
+
+## 🔎 Exploratory Data Analysis (EDA)
+
+EDA was performed to understand the dataset, explore patterns, and answer important business questions.
+
+### 1. Sales Analysis
+
+- Which branch generates the highest total sales?
+- What is the average sales amount per transaction?
+- Which city generates the highest revenue?
+- Which product line generates the highest revenue?
+- Which product line sells the highest quantity?
+- Which product line has the highest average unit price?
+
+### 2. Customer Analysis
+
+- Which customer type generates more revenue?
+- Which gender contributes more to total sales?
+- Which customer type has the highest average rating?
+
+### 3. Payment Analysis
+
+- What is the most popular payment method?
+- Which payment method generates the highest revenue?
+
+### 4. Time Analysis
+
+- Which day of the week has the highest sales?
+- Which month generates the highest revenue?
+- During which hours do most purchases occur?
+
+### 5. Statistical Analysis
+
+ Relationship Between Quantity and Sales:
+- Calculate covariance.
+- Calculate Pearson correlation.
+- Interpret the direction and strength of the relationship.
+
+ Sales Outlier Detection:
+- Calculate the first and third quartiles (Q1 and Q3).
+- Calculate the Interquartile Range (IQR).
+- Identify potential outliers using the lower and upper boundaries.
+
+ Customer Rating Distribution:
+- Calculate mean, median, and standard deviation.
+- Examine minimum and maximum ratings.
+- Analyze the distribution of customer ratings.
+
+## 📊 Key Statistical Results
+
+The following results were obtained during the analysis:
+
+| Metric | Result |
+|---|---:|
+| Average sales | 322.97 |
+| Median sales | 253.85 |
+| Quantity–Sales covariance | 507.14 |
+| Quantity–Sales Pearson correlation | 0.71 |
+| Number of potential sales outliers | 9 |
+| Average customer rating | 6.97 |
+| Median customer rating | 7.00 |
+| Customer rating standard deviation | 1.72 |
+| Minimum customer rating | 4.0 |
+| Maximum customer rating | 10.0 |
+
+## 📈 Data Visualization
+
+Matplotlib and Seaborn were used to create visualizations that communicate the findings of the analysis.
+
+The main visualizations include:
+
+1. Sales Distribution – Histogram
+
+   Shows the distribution of transaction sales and helps identify the skewness of sales values.
+
+2. Sales by Branch – Bar Chart
+
+   Compares total revenue generated by each supermarket branch.
+
+3. Sales by Product Line – Bar Chart
+
+   Compares revenue across different product categories.
+
+4. Payment Method Distribution – Pie Chart
+
+   Displays the proportion of transactions made using Ewallet, Cash, and Credit Card.
+
+5. Customer Ratings – Histogram
+
+   Illustrates the distribution and frequency of customer ratings.
+
+6. Sales Outliers – Boxplot
+
+   Visualizes the spread of sales values and highlights potential outliers.
+
+7. Sales by Hour – Line Chart
+
+   Shows how total sales change throughout the day and helps identify peak sales hours.
+
+8. Quantity vs Sales – Scatter Plot
+
+   Visualizes the relationship between the quantity purchased and the total sales amount.
+
+## 💡 Key Insights
+
+The analysis revealed several important findings:
+
+- Sales Distribution: Sales values are positively skewed, indicating that most transactions have relatively lower sales amounts, while fewer transactions have higher values.
+
+- City Performance: Naypyitaw generated the highest total sales among the three cities, with 110,568.71 in revenue.
+
+- Payment Preferences: Ewallet was the most popular payment method, accounting for 34.5% of transactions, followed closely by Cash at 34.4%.
+
+- Quantity and Sales Relationship:Pearson correlation was 0.71, indicating a strong positive relationship between quantity purchased and sales.
+
+- Sales Outliers: The IQR method identified 9 potential outlier transactions with unusually high sales values.
+
+- Customer Ratings:The average customer rating was approximately 6.97 out of 10, with ratings ranging from 4 to 10.
+
+## 🛠️ Tools & Technologies
+
+- Python: Main programming language used for data analysis.
+- Jupyter Notebook: Environment for executing code and documenting the analysis.
+- Pandas: Data manipulation, cleaning, grouping, and aggregation.
+- NumPy: Numerical calculations and statistical operations.
+- Matplotlib: Creating and customizing visualizations.
+- Seaborn: Statistical data visualization.
+
+## 🚀 Conclusion
+
+This project demonstrates the use of Python for a complete data analysis workflow, from data inspection and preparation to exploratory analysis, statistical calculations, and visualization.
+
+By analyzing supermarket transactions, customer behavior, payment preferences, product categories, and sales patterns, the project provides a better understanding of the supermarket's performance.
+
+It also demonstrates how statistical methods and visualizations can transform raw data into meaningful business insights and support data-driven decision-making.
+
+## 📚 Dataset Source & License
+
+- Dataset: Supermarket Sales
+
+- Source: "Supermarket Sales Dataset – Kaggle"(https://www.kaggle.com/datasets/aungpyaeap/supermarket-sales)
+
+- Dataset Owner: Aung Pyae
+
+- License: Apache License 2.0 (as displayed in the provided dataset screenshot).
+
+For more information about the license, please refer to the original dataset page.
+
+## 👨‍💻 Author
+
+anis-mo
