@@ -64,7 +64,7 @@ The main steps included:
 
 4. Inconsistent Values: Examined categorical columns to identify unexpected or inconsistent values.
 
-5. **Date Conversion: Converted the Date column into a datetime format using the appropriate day/month/year format.
+5. Date Conversion: Converted the Date column into a datetime format using the appropriate day/month/year format.
 
 6. Time Conversion: Converted the Time column into a datetime format to facilitate time-based analysis.
 
